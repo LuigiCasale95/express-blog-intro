@@ -46,7 +46,8 @@ app.get("/bacheca", (req, res) => {
             image: "C:\Users\Luigi\Desktop\BOOLEAN\express-blog-intro\public\img\torta_paesana.jpeg",
             tags: ["prova 1", "prova 2", "prova 3"]
         }
-    ]
+    ];
+    res.json(contenuti)
 })
 
 /* mettiamo in ascolto il server sulla porta definitiva */
